@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine Card</title>
+</head>
+<body>
+    <h1>Happy Valentine's Day!</h1>
+    <p>Your love makes my heart flutter.</p>
+    <audio id="background-music" autoplay loop>
+        <source src="your-music-file.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <button onclick="toggleMusic()">Toggle Music</button>
+
+    <script>
+        function toggleMusic() {
+            var audio = document.getElementById('background-music');
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        }
+    </script>
+</body>
+</html>
